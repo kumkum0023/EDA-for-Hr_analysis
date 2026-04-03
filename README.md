@@ -42,7 +42,7 @@ Overall workforce performance is stable and strong
 🔹 Low percentage of underperforming employees
 
 ⚡ How to Run
-git clone <https://github.com/kumkum0023/EDA-for-Hr_analysis/edit/main/README.md>
+git clone <https://github.com/kumkum0023/EDA-for-Hr_analysis/blob/main/HR_analysis.ipynb>
 cd HR-Data-Analysis
 jupyter notebook
 🌟 Future Scope
